@@ -5,5 +5,5 @@ import os
 class Settings:
     app_name: str = "PortScan_Audit"
     env: str = os.getenv("APP_ENV", "production")
-    batch_size: int = 150
-    timeout_sec: float = 10.0
+    batch_size: int = 50
+    timeout_sec: float = 12.5
