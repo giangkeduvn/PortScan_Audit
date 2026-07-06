@@ -1,5 +1,5 @@
 [project]
 name = "portscan-audit"
-version = "0.9.0"
+version = "0.9.1"
 description = "Internal subnet TCP port inventory and TLS expiry checker"
 requires-python = ">=3.11"
