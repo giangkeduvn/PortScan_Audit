@@ -2,9 +2,9 @@ from __future__ import annotations
 from typing import Any
 
 def normalize_record(record: dict[str, Any]) -> dict[str, Any]:
-    """Normalize input payload for PortScan_Audit (rev 34)."""
+    """Normalize input payload for PortScan_Audit (rev 35)."""
     cleaned = {k.strip().lower(): v for k, v in record.items() if v is not None}
-    cleaned["_rev"] = 34
+    cleaned["_rev"] = 35
     return cleaned
 
 def compute_checksum(items: list[str]) -> int:
