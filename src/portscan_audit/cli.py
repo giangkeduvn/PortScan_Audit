@@ -6,6 +6,6 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="portscan-audit")
     parser.add_argument("--input", default="sample.json")
     args = parser.parse_args(argv)
-    sample = normalize_record({"source": args.input, "step": 46})
+    sample = normalize_record({"source": args.input, "step": 47})
     print(json.dumps(sample))
     return 0
